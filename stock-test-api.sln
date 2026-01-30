@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stock-test-api", "stock-test-api.csproj", "{5B13102C-8130-4A78-914A-B1122B226D99}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B13102C-8130-4A78-914A-B1122B226D99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B13102C-8130-4A78-914A-B1122B226D99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B13102C-8130-4A78-914A-B1122B226D99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B13102C-8130-4A78-914A-B1122B226D99}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C6F23B2-E740-4CB6-877D-1394BF5D735B}
+	EndGlobalSection
+EndGlobal
